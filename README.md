@@ -119,7 +119,7 @@ DELETE /api/v1/projects/:id      # Delete project
 POST   /api/v1/projects/:id/deploy   # Trigger deployment
 ```
 
-## Documentation
+## Documentationss
 
 See the `/docs` folder for detailed documentation:
 

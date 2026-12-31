@@ -94,7 +94,7 @@ paas-platform/
 
 ## API Endpoints
 
-### Health Check
+### Health Checks
 ```
 GET /health         # Basic health check
 GET /health/ready   # Kubernetes readiness probe
